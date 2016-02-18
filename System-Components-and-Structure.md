@@ -2,8 +2,11 @@ The System consists of three key aspects:
 
 #Sensors:
 The sensors allow us to know important information about the rocket, such as acceleration and positioning. Sensors include:
+
 [GPS](https://www.sparkfun.com/products/8975)
+
 [Accelerometer](https://www.sparkfun.com/products/10736)
+
 [Altimeter/Barometer](https://www.adafruit.com/product/1900)
 
 #Controller:
