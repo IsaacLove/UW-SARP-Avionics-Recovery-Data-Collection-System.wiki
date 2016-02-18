@@ -2,7 +2,7 @@
 
 #[System Components and Structure](https://github.com/IsaacLove/UW-SARP-Avionics-Recovery-Data-Collection-System/wiki/System-Components-and-Structure)
 
-#Control Flow:
+#[Control Flow](https://github.com/IsaacLove/UW-SARP-Avionics-Recovery-Data-Collection-System/wiki/Control-Flow)
 
 #[Test Matrix](https://github.com/IsaacLove/UW-SARP-Avionics-Recovery-Data-Collection-System/wiki/Test-Matrix)
 
