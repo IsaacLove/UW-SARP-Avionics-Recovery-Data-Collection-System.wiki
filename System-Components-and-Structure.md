@@ -1,6 +1,5 @@
-The System consists of three key aspects:
-
 #Components:
+The System consists of three key aspects:
 
 ##Sensors:
 The sensors allow us to know important information about the rocket, such as acceleration and positioning. Sensors include:
