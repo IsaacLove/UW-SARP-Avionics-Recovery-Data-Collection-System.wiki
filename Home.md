@@ -1,8 +1,8 @@
 ###UW SARP A&R Data Processing
 
-##System Components and Structure:
+#[System Components and Structure](https://github.com/IsaacLove/UW-SARP-Avionics-Recovery-Data-Collection-System/wiki/System-Components-and-Structure)
 
-##Control Flow:
+#Control Flow:
 
-##Test Matrix:
+#Test Matrix:
 
