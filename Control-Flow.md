@@ -5,7 +5,7 @@ Arduinos have a very simple system functionality.  When the board is booted, it 
 Here we will mainly set up our pins to communicate with our sensors and other devices using SPI, all except for the [telemetry system](), which communicates through serial (more information available [here]()).
 
 #Main Loop
-The main loop is broken up into three main sub-tasks:
+The main loop will run every x seconds (or milliseconds).  X is yet to be determined.  The main loop is broken up into three main sub-tasks:
 
 ##Get:
 Get our sensor information.  This may involve taking multiple readings over a period of time and averaging the results to compensate for noisy readings.  All hail the power of the [bell curve](https://en.wikipedia.org/wiki/Normal_distribution)!
@@ -17,5 +17,3 @@ Compile our data into a standardized form, likely a string of the following form
 
 ##Flush:
 Push our message to both the on-board Data Logger and the telemetry system.
-
-The main loop will run every x seconds (or milliseconds).  X is yet to be determined.
